@@ -1,7 +1,8 @@
 # Pinned to a patched release. Bump deliberately; do not use a floating tag.
-# 8.4.28 (2026-11-19) fixes 14 CVEs over 8.4.27 (SRE-6671). Dependabot's weekly
-# docker rule (.github/dependabot.yml) proposes the next patch release.
-FROM php:8.4.28-apache
+# 8.4.29 (2026-12-17) fixes 15 CVEs over 8.4.28, incl. the mod_php Criticals
+# CVE-2026-150630/151113 (SRE-7613). Dependabot's weekly docker rule
+# (.github/dependabot.yml) proposes the next patch release.
+FROM php:8.4.29-apache
 
 # use docker-php-extension-installer for automatically get the right packages installed
 ADD --chmod=0755 https://github.com/mlocati/docker-php-extension-installer/releases/latest/download/install-php-extensions /usr/local/bin/
